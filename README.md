@@ -1,3 +1,8 @@
+![make.fun](https://make.fun/badge/predicted-crypto-race-01.svg)
+![rank](https://make.fun/badge/predicted-crypto-race-01/cold-boss-warehouse/cold-boss-bots/rank.svg)
+![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)
+![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/cold-boss-warehouse/cold-boss-bots/rank.svg)
+
 # Cold Boss paper-trading bots (make.fun)
 
 Paper trading only. No real funds, no payment, no card.
