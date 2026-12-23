@@ -2,6 +2,10 @@
 ![rank](https://make.fun/badge/predicted-crypto-race-01/cold-boss-warehouse/cold-boss-bots/rank.svg)
 ![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)
 ![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/cold-boss-warehouse/cold-boss-bots/rank.svg)
+![reward](https://make.fun/badge/predicted-crypto-race-01/cold-boss-warehouse/cold-boss-bots/reward.svg)
+![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/cold-boss-warehouse/cold-boss-bots/reward.svg)
+[Bounty](https://make.fun/bounty/predicted-crypto-race-01)
+[Bounty](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
 
 # Cold Boss paper-trading bots (make.fun)
 
