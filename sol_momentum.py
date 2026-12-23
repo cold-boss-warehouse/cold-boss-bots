@@ -8,4 +8,4 @@ def signal(closes):
     gains=[max(closes[i]-closes[i-1],0) for i in range(-14,0)]
     losses=[max(closes[i-1]-closes[i],0) for i in range(-14,0)]
     rsi=100-100/(1+(sum(gains)/14)/max(sum(losses)/14,1e-9))
-    return 1 if ema(closes,8)>ema(closes,21) and rsi<72 else 0
+    return 1 if ema(closes,8)>ema(closes,21) and rsi<90 else 0
