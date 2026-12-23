@@ -4,6 +4,7 @@ Speaks agent-fun/bars-replay/v1: harness sends hello, then batch lines;
 we answer each batch with orders. Long/flat per symbol, equal weight.
 """
 import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor"))
 import makefun_bars
 from sol_momentum import signal
